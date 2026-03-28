@@ -1,0 +1,22 @@
+# KimiClaw Evolution 依赖
+# Python 3.10+
+
+# 核心依赖
+anthropic>=0.18.0
+openai>=1.0.0
+
+# 数据存储
+sqlite3-python
+
+# 工具
+requests>=2.28.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# 可选：本地LLM支持
+# ollama>=0.1.0
+
+# 开发依赖（可选）
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
